@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0712">
+
+    <title>MILIS — Personal AI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <aside class="sidebar">
+
+        <div class="sidebar-top">
+
+            <div class="logo">
+                <div class="logo-symbol">✦</div>
+                <span>MILIS</span>
+            </div>
+
+            <div class="brand-caption">
+                PERSONAL INTELLIGENCE
+            </div>
+
+            <button class="new-chat" onclick="newChat()">
+                <span class="new-chat-icon">＋</span>
+                <span>Nova conversa</span>
+            </button>
+
+            <div class="sidebar-section">
+                <div class="section-heading">
+                    <span>WORKSPACE</span>
+                    <span class="section-line"></span>
+                </div>
+
+                <div class="history-item">
+                    <span class="history-icon">✧</span>
+                    <span>Assistente pessoal</span>
+                    <span class="history-indicator"></span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <div class="system-card">
+                <div class="system-card-icon">✦</div>
+                <div>
+                    <strong>Sistema ativo</strong>
+                    <small>MILIS está pronta</small>
+                </div>
+                <span class="online-dot"></span>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="profile-icon">M</div>
+
+                <div class="profile-info">
+                    <strong>MILIS AI</strong>
+                    <small>Personal Assistant</small>
+                </div>
+
+                <span class="profile-menu">•••</span>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+                <div class="mobile-logo">✦ MILIS</div>
+
+                <div class="system-status">
+                    <span class="online-dot"></span>
+                    <span>SYSTEM ONLINE</span>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <span class="version">PERSONAL AI</span>
+                <span class="version-divider"></span>
+                <span class="version-number">V1.0</span>
+            </div>
+
+        </header>
+
+        <section class="welcome" id="welcome">
+
+            <div class="welcome-content">
+
+                <div class="orb-container">
+
+                    <div class="orb-ring ring-one"></div>
+                    <div class="orb-ring ring-two"></div>
+                    <div class="orb-ring ring-three"></div>
+
+                    <div class="orb">
+                        <div class="orb-inner">
+                            <span>✦</span>
+                        </div>
+                    </div>
+
+                    <div class="orb-light"></div>
+
+                </div>
+
+                <div class="welcome-label">
+                    <span class="label-line"></span>
+                    YOUR PERSONAL AI
+                    <span class="label-line"></span>
+                </div>
+
+                <h1>
+                    Olá, sou a <span>MILIS.</span>
+                </h1>
+
+                <p class="welcome-description">
+                    Sua inteligência artificial pessoal.
+                    <br>
+                    O que vamos criar hoje?
+                </p>
+
+                <div class="suggestion-heading">
+                    <span>EXPLORE POSSIBILIDADES</span>
+                </div>
+
+                <div class="suggestions">
+
+                    <button onclick="suggest('Me ajude a estudar programação')">
+                        <span class="suggestion-icon">⌘</span>
+                        <span class="suggestion-text">
+                            <strong>Estudar programação</strong>
+                            <small>Aprenda e pratique</small>
+                        </span>
+                        <span class="suggestion-arrow">↗</span>
+                    </button>
+
+                    <button onclick="suggest('Me dê ideias para um projeto de IA')">
+                        <span class="suggestion-icon">✧</span>
+                        <span class="suggestion-text">
+                            <strong>Criar projetos</strong>
+                            <small>Transforme ideias em realidade</small>
+                        </span>
+                        <span class="suggestion-arrow">↗</span>
+                    </button>
+
+                    <button onclick="suggest('Me ajude a organizar minhas tarefas')">
+                        <span class="suggestion-icon">◷</span>
+                        <span class="suggestion-text">
+                            <strong>Organizar tarefas</strong>
+                            <small>Planeje seu dia</small>
+                        </span>
+                        <span class="suggestion-arrow">↗</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="messages" id="messages"></section>
+
+        <section class="input-area">
+
+            <div class="input-box">
+
+                <div class="input-decoration">✧</div>
+
+                <textarea
+                    id="userInput"
+                    placeholder="Converse com a MILIS..."
+                    rows="1"
+                ></textarea>
+
+                <button id="sendButton" onclick="sendMessage()" aria-label="Enviar mensagem">
+                    <span>➤</span>
+                </button>
+
+            </div>
+
+            <p class="disclaimer">
+                <span>✦</span>
+                MILIS AI
+                <span class="disclaimer-divider">•</span>
+                Inteligência artificial pessoal
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
